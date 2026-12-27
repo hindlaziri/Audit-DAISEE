@@ -178,15 +178,13 @@ If you use this code, please cite:
 }
 ```
 
-Please also cite the datasets you use:
+
 
 - **DAiSEE:** Gupta et al., *DAiSEE: Towards User Engagement Recognition in the Wild*, [arXiv:1609.01885](https://arxiv.org/abs/1609.01885).
 - **CMOSE:** Wu et al., *CMOSE: Comprehensive Multi-Modality Online Student Engagement Dataset with High-Quality Labels*, CVPR Workshops, 2024.
 - **Relabels:** Khan and Safa, *Revisiting Annotations in Online Student Engagement*, ICCDE, 2024, [doi:10.1145/3641181.3641186](https://doi.org/10.1145/3641181.3641186).
 
-## License
 
-The license will be added by the authors in a `LICENSE` file. The datasets and the face model keep their own licenses.
 
 ## Contact
 
