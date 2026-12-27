@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "The Student or the Moment? An Audit of Engagement Labels in DAiSEE and CMOSE"
+type: software
+repository-code: "https://github.com/hindlaziri/Audit-DAISEE"
+authors:
+  - family-names: Laziri
+    given-names: Hind
+    email: laziri.h825@ucd.ac.ma
+    affiliation: "Chouaib Doukkali University, El Jadida, Morocco"
+  - family-names: Riffi
+    given-names: Mohammed Essaid
+    affiliation: "Chouaib Doukkali University, El Jadida, Morocco"
+date-released: 2026-12-27
