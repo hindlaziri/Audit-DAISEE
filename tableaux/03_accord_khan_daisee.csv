@@ -1,7 +1,0 @@
-mesure,estimation,ic95_bas,ic95_haut,extraits,etudiants
-kappa_original_2_ou_3_contre_refait,0.0849,0.0536,0.1180,7142,90
-kappa_original_3_contre_refait,0.0936,0.0558,0.1309,7142,90
-auroc_note_originale_pour_refait,0.5729,0.5480,0.5983,7142,90
-correlation_extraits,0.1436,0.0934,0.1929,7142,90
-correlation_dans_etudiant_et_video,0.0579,0.0316,0.0870,7142,90
-correlation_moyennes_etudiants,0.3267,0.0732,0.5212,7142,90
