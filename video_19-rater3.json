@@ -1,0 +1,5488 @@
+[
+    {
+        "clipIdx": 0,
+        "startFrame": 98,
+        "startTime": "0:00:3.959",
+        "endFrame": 577,
+        "endTime": "0:00:23.100",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 1,
+        "startFrame": 588,
+        "startTime": "0:00:23.550",
+        "endFrame": 891,
+        "endTime": "0:00:35.670",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 2,
+        "startFrame": 913,
+        "startTime": "0:00:36.540",
+        "endFrame": 1184,
+        "endTime": "0:00:47.370",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 3,
+        "startFrame": 1186,
+        "startTime": "0:00:47.460",
+        "endFrame": 1486,
+        "endTime": "0:00:59.460",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 4,
+        "startFrame": 1501,
+        "startTime": "0:01:0.060",
+        "endFrame": 1749,
+        "endTime": "0:01:9.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 5,
+        "startFrame": 1761,
+        "startTime": "0:01:10.440",
+        "endFrame": 2306,
+        "endTime": "0:01:32.250",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 6,
+        "startFrame": 2328,
+        "startTime": "0:01:33.150",
+        "endFrame": 2853,
+        "endTime": "0:01:54.120",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 7,
+        "startFrame": 2877,
+        "startTime": "0:01:55.110",
+        "endFrame": 3669,
+        "endTime": "0:02:26.790",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 8,
+        "startFrame": 3701,
+        "startTime": "0:02:28.050",
+        "endFrame": 3957,
+        "endTime": "0:02:38.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 9,
+        "startFrame": 3996,
+        "startTime": "0:02:39.870",
+        "endFrame": 4468,
+        "endTime": "0:02:58.740",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 10,
+        "startFrame": 4518,
+        "startTime": "0:03:0.720",
+        "endFrame": 4761,
+        "endTime": "0:03:10.470",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 11,
+        "startFrame": 4777,
+        "startTime": "0:03:11.100",
+        "endFrame": 5165,
+        "endTime": "0:03:26.610",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 12,
+        "startFrame": 5168,
+        "startTime": "0:03:26.730",
+        "endFrame": 5497,
+        "endTime": "0:03:39.900",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.581,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 13,
+        "startFrame": 5512,
+        "startTime": "0:03:40.500",
+        "endFrame": 6000,
+        "endTime": "0:04:0.030",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 14,
+        "startFrame": 6029,
+        "startTime": "0:04:1.170",
+        "endFrame": 6351,
+        "endTime": "0:04:14.070",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 15,
+        "startFrame": 6381,
+        "startTime": "0:04:15.240",
+        "endFrame": 6664,
+        "endTime": "0:04:26.580",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 16,
+        "startFrame": 6690,
+        "startTime": "0:04:27.600",
+        "endFrame": 7106,
+        "endTime": "0:04:44.250",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.772
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 17,
+        "startFrame": 7124,
+        "startTime": "0:04:44.970",
+        "endFrame": 7475,
+        "endTime": "0:04:59.010",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.772
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 18,
+        "startFrame": 7486,
+        "startTime": "0:04:59.460",
+        "endFrame": 7866,
+        "endTime": "0:05:14.670",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 19,
+        "startFrame": 7913,
+        "startTime": "0:05:16.530",
+        "endFrame": 8307,
+        "endTime": "0:05:32.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 20,
+        "startFrame": 8349,
+        "startTime": "0:05:33.960",
+        "endFrame": 8574,
+        "endTime": "0:05:42.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 21,
+        "startFrame": 8601,
+        "startTime": "0:05:44.070",
+        "endFrame": 8829,
+        "endTime": "0:05:53.160",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 22,
+        "startFrame": 8858,
+        "startTime": "0:05:54.330",
+        "endFrame": 9115,
+        "endTime": "0:06:4.620",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 23,
+        "startFrame": 9128,
+        "startTime": "0:06:5.130",
+        "endFrame": 9404,
+        "endTime": "0:06:16.170",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 24,
+        "startFrame": 9429,
+        "startTime": "0:06:17.190",
+        "endFrame": 9655,
+        "endTime": "0:06:26.220",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 25,
+        "startFrame": 9672,
+        "startTime": "0:06:26.910",
+        "endFrame": 10217,
+        "endTime": "0:06:48.690",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 26,
+        "startFrame": 10222,
+        "startTime": "0:06:48.900",
+        "endFrame": 10492,
+        "endTime": "0:06:59.700",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 27,
+        "startFrame": 10527,
+        "startTime": "0:07:1.080",
+        "endFrame": 10824,
+        "endTime": "0:07:12.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 28,
+        "startFrame": 10835,
+        "startTime": "0:07:13.410",
+        "endFrame": 11187,
+        "endTime": "0:07:27.510",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 29,
+        "startFrame": 11197,
+        "startTime": "0:07:27.900",
+        "endFrame": 11446,
+        "endTime": "0:07:37.860",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.553,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 30,
+        "startFrame": 11458,
+        "startTime": "0:07:38.340",
+        "endFrame": 11806,
+        "endTime": "0:07:52.260",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 31,
+        "startFrame": 11822,
+        "startTime": "0:07:52.890",
+        "endFrame": 12183,
+        "endTime": "0:08:7.350",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 32,
+        "startFrame": 12198,
+        "startTime": "0:08:7.950",
+        "endFrame": 12634,
+        "endTime": "0:08:25.380",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 33,
+        "startFrame": 12646,
+        "startTime": "0:08:25.860",
+        "endFrame": 12971,
+        "endTime": "0:08:38.850",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 34,
+        "startFrame": 13000,
+        "startTime": "0:08:40.020",
+        "endFrame": 13445,
+        "endTime": "0:08:57.810",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 35,
+        "startFrame": 13455,
+        "startTime": "0:08:58.200",
+        "endFrame": 13947,
+        "endTime": "0:09:17.880",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 36,
+        "startFrame": 13988,
+        "startTime": "0:09:19.530",
+        "endFrame": 14274,
+        "endTime": "0:09:30.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.772
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 37,
+        "startFrame": 14327,
+        "startTime": "0:09:33.090",
+        "endFrame": 14666,
+        "endTime": "0:09:46.650",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 38,
+        "startFrame": 14713,
+        "startTime": "0:09:48.540",
+        "endFrame": 15133,
+        "endTime": "0:10:5.340",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 39,
+        "startFrame": 15141,
+        "startTime": "0:10:5.670",
+        "endFrame": 15554,
+        "endTime": "0:10:22.170",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 40,
+        "startFrame": 15591,
+        "startTime": "0:10:23.670",
+        "endFrame": 15818,
+        "endTime": "0:10:32.730",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 41,
+        "startFrame": 15818,
+        "startTime": "0:10:32.730",
+        "endFrame": 16192,
+        "endTime": "0:10:47.700",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 42,
+        "startFrame": 16220,
+        "startTime": "0:10:48.810",
+        "endFrame": 16447,
+        "endTime": "0:10:57.900",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 43,
+        "startFrame": 16470,
+        "startTime": "0:10:58.800",
+        "endFrame": 17093,
+        "endTime": "0:11:23.730",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 44,
+        "startFrame": 17123,
+        "startTime": "0:11:24.930",
+        "endFrame": 17547,
+        "endTime": "0:11:41.910",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 45,
+        "startFrame": 17553,
+        "startTime": "0:11:42.150",
+        "endFrame": 17801,
+        "endTime": "0:11:52.050",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 46,
+        "startFrame": 17827,
+        "startTime": "0:11:53.100",
+        "endFrame": 18193,
+        "endTime": "0:12:7.740",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 47,
+        "startFrame": 18203,
+        "startTime": "0:12:8.130",
+        "endFrame": 18498,
+        "endTime": "0:12:19.920",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 48,
+        "startFrame": 18525,
+        "startTime": "0:12:21.030",
+        "endFrame": 18844,
+        "endTime": "0:12:33.780",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 49,
+        "startFrame": 18867,
+        "startTime": "0:12:34.680",
+        "endFrame": 19278,
+        "endTime": "0:12:51.150",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 50,
+        "startFrame": 19289,
+        "startTime": "0:12:51.570",
+        "endFrame": 19752,
+        "endTime": "0:13:10.110",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 51,
+        "startFrame": 19762,
+        "startTime": "0:13:10.500",
+        "endFrame": 20114,
+        "endTime": "0:13:24.570",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 52,
+        "startFrame": 20136,
+        "startTime": "0:13:25.440",
+        "endFrame": 20607,
+        "endTime": "0:13:44.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 53,
+        "startFrame": 20612,
+        "startTime": "0:13:44.490",
+        "endFrame": 20871,
+        "endTime": "0:13:54.870",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 54,
+        "startFrame": 20878,
+        "startTime": "0:13:55.140",
+        "endFrame": 21468,
+        "endTime": "0:14:18.750",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 55,
+        "startFrame": 21507,
+        "startTime": "0:14:20.280",
+        "endFrame": 21849,
+        "endTime": "0:14:33.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 56,
+        "startFrame": 21878,
+        "startTime": "0:14:35.130",
+        "endFrame": 22141,
+        "endTime": "0:14:45.660",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 57,
+        "startFrame": 22141,
+        "startTime": "0:14:45.660",
+        "endFrame": 22403,
+        "endTime": "0:14:56.130",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 58,
+        "startFrame": 22404,
+        "startTime": "0:14:56.190",
+        "endFrame": 22656,
+        "endTime": "0:15:6.270",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 59,
+        "startFrame": 22678,
+        "startTime": "0:15:7.140",
+        "endFrame": 22927,
+        "endTime": "0:15:17.100",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 60,
+        "startFrame": 22938,
+        "startTime": "0:15:17.550",
+        "endFrame": 23294,
+        "endTime": "0:15:31.770",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 61,
+        "startFrame": 23307,
+        "startTime": "0:15:32.310",
+        "endFrame": 23607,
+        "endTime": "0:15:44.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 62,
+        "startFrame": 23635,
+        "startTime": "0:15:45.420",
+        "endFrame": 24030,
+        "endTime": "0:16:1.200",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 63,
+        "startFrame": 24064,
+        "startTime": "0:16:2.580",
+        "endFrame": 24287,
+        "endTime": "0:16:11.490",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 64,
+        "startFrame": 24318,
+        "startTime": "0:16:12.720",
+        "endFrame": 24762,
+        "endTime": "0:16:30.510",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 65,
+        "startFrame": 24765,
+        "startTime": "0:16:30.630",
+        "endFrame": 25201,
+        "endTime": "0:16:48.060",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 66,
+        "startFrame": 25239,
+        "startTime": "0:16:49.560",
+        "endFrame": 25583,
+        "endTime": "0:17:3.330",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 67,
+        "startFrame": 25611,
+        "startTime": "0:17:4.440",
+        "endFrame": 25987,
+        "endTime": "0:17:19.500",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 68,
+        "startFrame": 25991,
+        "startTime": "0:17:19.650",
+        "endFrame": 26382,
+        "endTime": "0:17:35.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 69,
+        "startFrame": 26402,
+        "startTime": "0:17:36.090",
+        "endFrame": 26781,
+        "endTime": "0:17:51.270",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 70,
+        "startFrame": 26805,
+        "startTime": "0:17:52.230",
+        "endFrame": 27159,
+        "endTime": "0:18:6.390",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 71,
+        "startFrame": 27280,
+        "startTime": "0:18:11.220",
+        "endFrame": 27435,
+        "endTime": "0:18:17.430",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 72,
+        "startFrame": 27533,
+        "startTime": "0:18:21.360",
+        "endFrame": 27712,
+        "endTime": "0:18:28.500",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 73,
+        "startFrame": 27810,
+        "startTime": "0:18:32.430",
+        "endFrame": 28155,
+        "endTime": "0:18:46.200",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 74,
+        "startFrame": 28168,
+        "startTime": "0:18:46.740",
+        "endFrame": 28475,
+        "endTime": "0:18:59.010",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 75,
+        "startFrame": 28483,
+        "startTime": "0:18:59.340",
+        "endFrame": 28777,
+        "endTime": "0:19:11.100",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 76,
+        "startFrame": 28786,
+        "startTime": "0:19:11.460",
+        "endFrame": 29147,
+        "endTime": "0:19:25.890",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 77,
+        "startFrame": 29166,
+        "startTime": "0:19:26.670",
+        "endFrame": 29415,
+        "endTime": "0:19:36.630",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 78,
+        "startFrame": 29426,
+        "startTime": "0:19:37.050",
+        "endFrame": 29711,
+        "endTime": "0:19:48.450",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 79,
+        "startFrame": 29718,
+        "startTime": "0:19:48.750",
+        "endFrame": 30020,
+        "endTime": "0:20:0.840",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 80,
+        "startFrame": 30051,
+        "startTime": "0:20:2.040",
+        "endFrame": 30284,
+        "endTime": "0:20:11.370",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 81,
+        "startFrame": 30320,
+        "startTime": "0:20:12.810",
+        "endFrame": 30618,
+        "endTime": "0:20:24.750",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 82,
+        "startFrame": 30663,
+        "startTime": "0:20:26.520",
+        "endFrame": 30902,
+        "endTime": "0:20:36.090",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 83,
+        "startFrame": 30905,
+        "startTime": "0:20:36.210",
+        "endFrame": 31232,
+        "endTime": "0:20:49.290",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 84,
+        "startFrame": 31233,
+        "startTime": "0:20:49.320",
+        "endFrame": 31695,
+        "endTime": "0:21:7.800",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 85,
+        "startFrame": 31710,
+        "startTime": "0:21:8.400",
+        "endFrame": 32317,
+        "endTime": "0:21:32.700",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 86,
+        "startFrame": 32325,
+        "startTime": "0:21:33.000",
+        "endFrame": 32643,
+        "endTime": "0:21:45.720",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 87,
+        "startFrame": 32658,
+        "startTime": "0:21:46.350",
+        "endFrame": 33067,
+        "endTime": "0:22:2.700",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 88,
+        "startFrame": 33103,
+        "startTime": "0:22:4.140",
+        "endFrame": 34153,
+        "endTime": "0:22:46.140",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 89,
+        "startFrame": 34165,
+        "startTime": "0:22:46.620",
+        "endFrame": 34536,
+        "endTime": "0:23:1.470",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 90,
+        "startFrame": 34553,
+        "startTime": "0:23:2.130",
+        "endFrame": 34827,
+        "endTime": "0:23:13.110",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 91,
+        "startFrame": 34842,
+        "startTime": "0:23:13.680",
+        "endFrame": 35108,
+        "endTime": "0:23:24.330",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 92,
+        "startFrame": 35109,
+        "startTime": "0:23:24.360",
+        "endFrame": 35365,
+        "endTime": "0:23:34.620",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 93,
+        "startFrame": 35380,
+        "startTime": "0:23:35.220",
+        "endFrame": 35877,
+        "endTime": "0:23:55.110",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 94,
+        "startFrame": 35925,
+        "startTime": "0:23:57.000",
+        "endFrame": 36136,
+        "endTime": "0:24:5.460",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 95,
+        "startFrame": 36138,
+        "startTime": "0:24:5.520",
+        "endFrame": 36416,
+        "endTime": "0:24:16.650",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 96,
+        "startFrame": 36430,
+        "startTime": "0:24:17.220",
+        "endFrame": 36760,
+        "endTime": "0:24:30.420",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 97,
+        "startFrame": 36789,
+        "startTime": "0:24:31.590",
+        "endFrame": 37064,
+        "endTime": "0:24:42.570",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 98,
+        "startFrame": 37097,
+        "startTime": "0:24:43.890",
+        "endFrame": 37329,
+        "endTime": "0:24:53.160",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 99,
+        "startFrame": 37455,
+        "startTime": "0:24:58.230",
+        "endFrame": 37938,
+        "endTime": "0:25:17.520",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 100,
+        "startFrame": 37961,
+        "startTime": "0:25:18.450",
+        "endFrame": 38400,
+        "endTime": "0:25:36.030",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 101,
+        "startFrame": 38400,
+        "startTime": "0:25:36.030",
+        "endFrame": 38724,
+        "endTime": "0:25:48.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 102,
+        "startFrame": 38754,
+        "startTime": "0:25:50.160",
+        "endFrame": 38976,
+        "endTime": "0:25:59.070",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 103,
+        "startFrame": 39008,
+        "startTime": "0:26:0.330",
+        "endFrame": 39277,
+        "endTime": "0:26:11.100",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 104,
+        "startFrame": 39369,
+        "startTime": "0:26:14.760",
+        "endFrame": 39589,
+        "endTime": "0:26:23.580",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 105,
+        "startFrame": 39603,
+        "startTime": "0:26:24.150",
+        "endFrame": 40013,
+        "endTime": "0:26:40.530",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 106,
+        "startFrame": 40024,
+        "startTime": "0:26:40.980",
+        "endFrame": 40275,
+        "endTime": "0:26:51.000",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 107,
+        "startFrame": 40328,
+        "startTime": "0:26:53.130",
+        "endFrame": 40791,
+        "endTime": "0:27:11.640",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 108,
+        "startFrame": 40878,
+        "startTime": "0:27:15.150",
+        "endFrame": 41207,
+        "endTime": "0:27:28.290",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 109,
+        "startFrame": 41455,
+        "startTime": "0:27:38.220",
+        "endFrame": 41775,
+        "endTime": "0:27:51.030",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 110,
+        "startFrame": 41899,
+        "startTime": "0:27:55.980",
+        "endFrame": 42114,
+        "endTime": "0:28:4.560",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 111,
+        "startFrame": 42173,
+        "startTime": "0:28:6.930",
+        "endFrame": 42365,
+        "endTime": "0:28:14.610",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 112,
+        "startFrame": 42411,
+        "startTime": "0:28:16.470",
+        "endFrame": 42840,
+        "endTime": "0:28:33.600",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.541,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 113,
+        "startFrame": 42847,
+        "startTime": "0:28:33.900",
+        "endFrame": 43234,
+        "endTime": "0:28:49.380",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.516,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 114,
+        "startFrame": 43245,
+        "startTime": "0:28:49.800",
+        "endFrame": 43497,
+        "endTime": "0:28:59.880",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 115,
+        "startFrame": 43520,
+        "startTime": "0:29:0.810",
+        "endFrame": 43935,
+        "endTime": "0:29:17.430",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 116,
+        "startFrame": 43962,
+        "startTime": "0:29:18.480",
+        "endFrame": 44304,
+        "endTime": "0:29:32.190",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.772
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 117,
+        "startFrame": 44332,
+        "startTime": "0:29:33.300",
+        "endFrame": 44564,
+        "endTime": "0:29:42.570",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 118,
+        "startFrame": 44583,
+        "startTime": "0:29:43.320",
+        "endFrame": 44877,
+        "endTime": "0:29:55.080",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 119,
+        "startFrame": 44935,
+        "startTime": "0:29:57.420",
+        "endFrame": 45317,
+        "endTime": "0:30:12.690",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 120,
+        "startFrame": 45321,
+        "startTime": "0:30:12.840",
+        "endFrame": 45815,
+        "endTime": "0:30:32.610",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 121,
+        "startFrame": 45826,
+        "startTime": "0:30:33.060",
+        "endFrame": 46076,
+        "endTime": "0:30:43.050",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 122,
+        "startFrame": 46078,
+        "startTime": "0:30:43.140",
+        "endFrame": 46430,
+        "endTime": "0:30:57.210",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "I am guessing he is taking notes here. I see his arm moving somewhat so I score him \"engaged\".",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 123,
+        "startFrame": 46458,
+        "startTime": "0:30:58.320",
+        "endFrame": 46704,
+        "endTime": "0:31:8.190",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 124,
+        "startFrame": 46712,
+        "startTime": "0:31:8.490",
+        "endFrame": 46990,
+        "endTime": "0:31:19.620",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 125,
+        "startFrame": 47007,
+        "startTime": "0:31:20.310",
+        "endFrame": 47433,
+        "endTime": "0:31:37.350",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 126,
+        "startFrame": 47442,
+        "startTime": "0:31:37.680",
+        "endFrame": 48024,
+        "endTime": "0:32:0.960",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 127,
+        "startFrame": 48053,
+        "startTime": "0:32:2.130",
+        "endFrame": 48499,
+        "endTime": "0:32:19.980",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 128,
+        "startFrame": 48506,
+        "startTime": "0:32:20.250",
+        "endFrame": 48841,
+        "endTime": "0:32:33.660",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 129,
+        "startFrame": 48852,
+        "startTime": "0:32:34.110",
+        "endFrame": 49128,
+        "endTime": "0:32:45.150",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 130,
+        "startFrame": 49159,
+        "startTime": "0:32:46.380",
+        "endFrame": 49450,
+        "endTime": "0:32:58.020",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 131,
+        "startFrame": 49484,
+        "startTime": "0:32:59.370",
+        "endFrame": 49755,
+        "endTime": "0:33:10.230",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 132,
+        "startFrame": 49800,
+        "startTime": "0:33:12.000",
+        "endFrame": 50120,
+        "endTime": "0:33:24.810",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 133,
+        "startFrame": 50142,
+        "startTime": "0:33:25.710",
+        "endFrame": 50434,
+        "endTime": "0:33:37.380",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 134,
+        "startFrame": 50466,
+        "startTime": "0:33:38.640",
+        "endFrame": 50701,
+        "endTime": "0:33:48.060",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 135,
+        "startFrame": 50733,
+        "startTime": "0:33:49.320",
+        "endFrame": 51474,
+        "endTime": "0:34:18.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 136,
+        "startFrame": 51516,
+        "startTime": "0:34:20.670",
+        "endFrame": 51970,
+        "endTime": "0:34:38.820",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 137,
+        "startFrame": 51977,
+        "startTime": "0:34:39.090",
+        "endFrame": 52426,
+        "endTime": "0:34:57.060",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 138,
+        "startFrame": 52470,
+        "startTime": "0:34:58.830",
+        "endFrame": 52999,
+        "endTime": "0:35:19.980",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 139,
+        "startFrame": 53000,
+        "startTime": "0:35:20.010",
+        "endFrame": 53263,
+        "endTime": "0:35:30.540",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 140,
+        "startFrame": 53293,
+        "startTime": "0:35:31.740",
+        "endFrame": 53562,
+        "endTime": "0:35:42.510",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 141,
+        "startFrame": 53613,
+        "startTime": "0:35:44.550",
+        "endFrame": 53831,
+        "endTime": "0:35:53.250",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 142,
+        "startFrame": 53990,
+        "startTime": "0:35:59.610",
+        "endFrame": 54294,
+        "endTime": "0:36:11.760",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 143,
+        "startFrame": 54315,
+        "startTime": "0:36:12.600",
+        "endFrame": 54738,
+        "endTime": "0:36:29.550",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 144,
+        "startFrame": 54776,
+        "startTime": "0:36:31.050",
+        "endFrame": 55013,
+        "endTime": "0:36:40.530",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 145,
+        "startFrame": 55047,
+        "startTime": "0:36:41.910",
+        "endFrame": 55314,
+        "endTime": "0:36:52.560",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.516,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 146,
+        "startFrame": 55329,
+        "startTime": "0:36:53.190",
+        "endFrame": 55857,
+        "endTime": "0:37:14.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 147,
+        "startFrame": 55920,
+        "startTime": "0:37:16.830",
+        "endFrame": 56115,
+        "endTime": "0:37:24.600",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 148,
+        "startFrame": 56141,
+        "startTime": "0:37:25.680",
+        "endFrame": 56427,
+        "endTime": "0:37:37.080",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 149,
+        "startFrame": 56429,
+        "startTime": "0:37:37.170",
+        "endFrame": 56715,
+        "endTime": "0:37:48.600",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 150,
+        "startFrame": 56748,
+        "startTime": "0:37:49.950",
+        "endFrame": 57036,
+        "endTime": "0:38:1.470",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 151,
+        "startFrame": 57045,
+        "startTime": "0:38:1.830",
+        "endFrame": 57381,
+        "endTime": "0:38:15.270",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 152,
+        "startFrame": 57617,
+        "startTime": "0:38:24.690",
+        "endFrame": 57626,
+        "endTime": "0:38:25.050",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "only 2ish seconds",
+                "position": {
+                    "topleft": [
+                        0.55,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 153,
+        "startFrame": 57729,
+        "startTime": "0:38:29.160",
+        "endFrame": 58144,
+        "endTime": "0:38:45.780",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 154,
+        "startFrame": 58157,
+        "startTime": "0:38:46.290",
+        "endFrame": 58552,
+        "endTime": "0:39:2.100",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 155,
+        "startFrame": 58617,
+        "startTime": "0:39:4.710",
+        "endFrame": 58911,
+        "endTime": "0:39:16.470",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 156,
+        "startFrame": 58912,
+        "startTime": "0:39:16.500",
+        "endFrame": 59220,
+        "endTime": "0:39:28.800",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 157,
+        "startFrame": 59303,
+        "startTime": "0:39:32.130",
+        "endFrame": 59878,
+        "endTime": "0:39:55.140",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 158,
+        "startFrame": 60045,
+        "startTime": "0:40:1.830",
+        "endFrame": 60261,
+        "endTime": "0:40:10.440",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 159,
+        "startFrame": 60291,
+        "startTime": "0:40:11.670",
+        "endFrame": 60515,
+        "endTime": "0:40:20.610",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 160,
+        "startFrame": 60515,
+        "startTime": "0:40:20.610",
+        "endFrame": 60840,
+        "endTime": "0:40:33.630",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 161,
+        "startFrame": 60885,
+        "startTime": "0:40:35.430",
+        "endFrame": 61160,
+        "endTime": "0:40:46.410",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 162,
+        "startFrame": 61245,
+        "startTime": "0:40:49.830",
+        "endFrame": 61601,
+        "endTime": "0:41:4.050",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 163,
+        "startFrame": 61611,
+        "startTime": "0:41:4.440",
+        "endFrame": 62092,
+        "endTime": "0:41:23.700",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.229
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 164,
+        "startFrame": 62102,
+        "startTime": "0:41:24.090",
+        "endFrame": 62466,
+        "endTime": "0:41:38.640",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 165,
+        "startFrame": 62496,
+        "startTime": "0:41:39.840",
+        "endFrame": 62723,
+        "endTime": "0:41:48.930",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 166,
+        "startFrame": 62762,
+        "startTime": "0:41:50.490",
+        "endFrame": 63043,
+        "endTime": "0:42:1.740",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 167,
+        "startFrame": 63078,
+        "startTime": "0:42:3.120",
+        "endFrame": 63510,
+        "endTime": "0:42:20.430",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 168,
+        "startFrame": 63537,
+        "startTime": "0:42:21.480",
+        "endFrame": 63770,
+        "endTime": "0:42:30.810",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 169,
+        "startFrame": 63801,
+        "startTime": "0:42:32.070",
+        "endFrame": 64079,
+        "endTime": "0:42:43.170",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 170,
+        "startFrame": 64106,
+        "startTime": "0:42:44.250",
+        "endFrame": 64718,
+        "endTime": "0:43:8.730",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 171,
+        "startFrame": 64728,
+        "startTime": "0:43:9.150",
+        "endFrame": 65076,
+        "endTime": "0:43:23.040",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 172,
+        "startFrame": 65084,
+        "startTime": "0:43:23.370",
+        "endFrame": 65488,
+        "endTime": "0:43:39.540",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 173,
+        "startFrame": 65497,
+        "startTime": "0:43:39.900",
+        "endFrame": 65779,
+        "endTime": "0:43:51.180",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 174,
+        "startFrame": 65802,
+        "startTime": "0:43:52.110",
+        "endFrame": 66090,
+        "endTime": "0:44:3.630",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 175,
+        "startFrame": 66099,
+        "startTime": "0:44:3.960",
+        "endFrame": 66456,
+        "endTime": "0:44:18.240",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 176,
+        "startFrame": 66465,
+        "startTime": "0:44:18.630",
+        "endFrame": 66718,
+        "endTime": "0:44:28.740",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 177,
+        "startFrame": 66728,
+        "startTime": "0:44:29.130",
+        "endFrame": 67285,
+        "endTime": "0:44:51.420",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "writing notes",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 178,
+        "startFrame": 67355,
+        "startTime": "0:44:54.210",
+        "endFrame": 67817,
+        "endTime": "0:45:12.690",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "writing notes",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 179,
+        "startFrame": 67929,
+        "startTime": "0:45:17.160",
+        "endFrame": 68148,
+        "endTime": "0:45:25.920",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 180,
+        "startFrame": 68178,
+        "startTime": "0:45:27.120",
+        "endFrame": 68631,
+        "endTime": "0:45:45.270",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 181,
+        "startFrame": 72615,
+        "startTime": "0:48:24.600",
+        "endFrame": 72981,
+        "endTime": "0:48:39.270",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.772
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 182,
+        "startFrame": 73071,
+        "startTime": "0:48:42.840",
+        "endFrame": 73425,
+        "endTime": "0:48:57.000",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 183,
+        "startFrame": 73445,
+        "startTime": "0:48:57.810",
+        "endFrame": 73714,
+        "endTime": "0:49:8.580",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 184,
+        "startFrame": 104852,
+        "startTime": "1:09:54.090",
+        "endFrame": 105176,
+        "endTime": "1:10:7.050",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 185,
+        "startFrame": 105203,
+        "startTime": "1:10:8.130",
+        "endFrame": 105507,
+        "endTime": "1:10:20.280",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 186,
+        "startFrame": 105565,
+        "startTime": "1:10:22.620",
+        "endFrame": 105785,
+        "endTime": "1:10:31.410",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 187,
+        "startFrame": 105801,
+        "startTime": "1:10:32.040",
+        "endFrame": 106153,
+        "endTime": "1:10:46.140",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 188,
+        "startFrame": 106182,
+        "startTime": "1:10:47.310",
+        "endFrame": 106766,
+        "endTime": "1:11:10.650",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 189,
+        "startFrame": 106796,
+        "startTime": "1:11:11.850",
+        "endFrame": 107064,
+        "endTime": "1:11:22.590",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 190,
+        "startFrame": 107093,
+        "startTime": "1:11:23.730",
+        "endFrame": 107698,
+        "endTime": "1:11:47.940",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.226
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 191,
+        "startFrame": 107724,
+        "startTime": "1:11:48.990",
+        "endFrame": 107986,
+        "endTime": "1:11:59.460",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 192,
+        "startFrame": 108016,
+        "startTime": "1:12:0.660",
+        "endFrame": 108563,
+        "endTime": "1:12:22.530",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 193,
+        "startFrame": 108629,
+        "startTime": "1:12:25.170",
+        "endFrame": 108866,
+        "endTime": "1:12:34.650",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.228
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 194,
+        "startFrame": 108894,
+        "startTime": "1:12:35.760",
+        "endFrame": 109181,
+        "endTime": "1:12:47.250",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 195,
+        "startFrame": 109231,
+        "startTime": "1:12:49.260",
+        "endFrame": 109603,
+        "endTime": "1:13:4.140",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 196,
+        "startFrame": 109634,
+        "startTime": "1:13:5.370",
+        "endFrame": 110145,
+        "endTime": "1:13:25.800",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 197,
+        "startFrame": 110205,
+        "startTime": "1:13:28.200",
+        "endFrame": 110688,
+        "endTime": "1:13:47.520",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 198,
+        "startFrame": 110714,
+        "startTime": "1:13:48.570",
+        "endFrame": 110950,
+        "endTime": "1:13:58.020",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 199,
+        "startFrame": 110984,
+        "startTime": "1:13:59.400",
+        "endFrame": 111353,
+        "endTime": "1:14:14.130",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 200,
+        "startFrame": 111372,
+        "startTime": "1:14:14.880",
+        "endFrame": 111965,
+        "endTime": "1:14:38.610",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 201,
+        "startFrame": 111981,
+        "startTime": "1:14:39.240",
+        "endFrame": 112312,
+        "endTime": "1:14:52.500",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Disengage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 202,
+        "startFrame": 112348,
+        "startTime": "1:14:53.940",
+        "endFrame": 112564,
+        "endTime": "1:15:2.580",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 203,
+        "startFrame": 112599,
+        "startTime": "1:15:3.990",
+        "endFrame": 112914,
+        "endTime": "1:15:16.560",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 204,
+        "startFrame": 112988,
+        "startTime": "1:15:19.530",
+        "endFrame": 113248,
+        "endTime": "1:15:29.940",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 205,
+        "startFrame": 113658,
+        "startTime": "1:15:46.350",
+        "endFrame": 113682,
+        "endTime": "1:15:47.310",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.229
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 206,
+        "startFrame": 116906,
+        "startTime": "1:17:56.250",
+        "endFrame": 116944,
+        "endTime": "1:17:57.780",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.5,
+                        0.231
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 207,
+        "startFrame": 118815,
+        "startTime": "1:19:12.630",
+        "endFrame": 118899,
+        "endTime": "1:19:15.990",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 208,
+        "startFrame": 118932,
+        "startTime": "1:19:17.280",
+        "endFrame": 119189,
+        "endTime": "1:19:27.570",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 209,
+        "startFrame": 119199,
+        "startTime": "1:19:27.960",
+        "endFrame": 119589,
+        "endTime": "1:19:43.590",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Highly Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "clipIdx": 210,
+        "startFrame": 119609,
+        "startTime": "1:19:44.400",
+        "endFrame": 119877,
+        "endTime": "1:19:55.110",
+        "category": "",
+        "note": "",
+        "people": [
+            {
+                "name": "person1",
+                "category": "Engage",
+                "note": "",
+                "position": {
+                    "topleft": [
+                        0.499,
+                        0.224
+                    ],
+                    "bottomright": [
+                        0.998,
+                        0.774
+                    ]
+                }
+            }
+        ]
+    }
+]
