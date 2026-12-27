@@ -1,0 +1,6 @@
+base,exactitude,ic95_bas,ic95_haut,exactitude_moyenne_des_classes,auroc_desengagement,extraits
+classe_majoritaire,0.69369,0.66749,0.71908,0.25000,,1221
+note_la_plus_frequente_de_l_etudiant,0.70762,0.68223,0.73382,0.28610,0.74597,1221
+extrait_d_entrainement_le_plus_proche,0.69943,0.67240,0.72563,0.55703,,1221
+vote_pondere_60s,0.72809,0.70352,0.75266,0.45058,0.82003,1221
+logistique_I3D,0.73720,0.71201,0.76154,0.38715,,1191

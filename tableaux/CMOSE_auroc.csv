@@ -1,0 +1,17 @@
+decoupage,mesure,auroc,ic95_bas,ic95_haut,melange_moyenne,p_melange,decalage_moyenne,p_decalage,extraits,positifs,etudiants,etudiants_avec_les_deux_cas
+etudiants_separes,total,0.65335,0.60995,0.69859,0.53003,0.00050,0.52990,0.00050,11902,2512,103,98.00000
+etudiants_separes,intra_etudiant,0.68788,0.65890,0.71872,0.50014,0.00050,0.50003,0.00050,11902,2512,103,98.00000
+etudiants_separes,intra_etudiant_60s,0.66642,0.63977,0.69508,0.50001,0.00050,0.50018,0.00050,11902,2512,103,98.00000
+etudiants_separes,score_moyen_de_l_etudiant,0.54006,,,,,,,11902,2512,103,
+etudiants_communs,total,0.77030,0.73885,0.79873,0.62714,0.00050,0.62714,0.00050,11902,2512,103,97.00000
+etudiants_communs,intra_etudiant,0.72006,0.69381,0.75135,0.49991,0.00050,0.49999,0.00050,11902,2512,103,97.00000
+etudiants_communs,intra_etudiant_60s,0.67796,0.64856,0.70998,0.49962,0.00050,0.50009,0.00050,11902,2512,103,97.00000
+etudiants_communs,score_moyen_de_l_etudiant,0.68913,,,,,,,11902,2512,103,
+seances_separees,total,0.65951,0.61528,0.70170,0.53825,0.00050,0.53840,0.00050,11902,2512,103,98.00000
+seances_separees,intra_etudiant,0.68443,0.65492,0.71315,0.50020,0.00050,0.50035,0.00050,11902,2512,103,98.00000
+seances_separees,intra_etudiant_60s,0.66103,0.63158,0.68768,0.50010,0.00050,0.50012,0.00050,11902,2512,103,98.00000
+seances_separees,score_moyen_de_l_etudiant,0.53914,,,,,,,11902,2512,103,
+officiel_etudiants_communs,total,0.76218,0.71722,0.80595,0.64853,0.00050,0.64774,0.00050,1191,251,100,63.00000
+officiel_etudiants_communs,intra_etudiant,0.68467,0.63896,0.72970,0.50022,0.00050,0.49920,0.00050,1191,251,100,63.00000
+officiel_etudiants_communs,intra_etudiant_60s,0.62963,0.53534,0.73335,0.49933,0.01549,0.50043,0.01849,1191,251,100,63.00000
+officiel_etudiants_communs,score_moyen_de_l_etudiant,0.71918,,,,,,,1191,251,100,
